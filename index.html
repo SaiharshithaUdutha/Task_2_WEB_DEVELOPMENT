@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Web App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Web Application</h1>
+    <p>HTML • CSS • JavaScript</p>
+</header>
+
+<main class="grid">
+
+<section class="card">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email Address">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+        <p id="error"></p>
+    </form>
+</section>
+
+<section class="card">
+    <h2>My Tasks</h2>
+    <div class="todo">
+        <input type="text" id="taskInput" placeholder="Add new task...">
+        
+    <br><br>
+        <button onclick="addTask()" class="bt1">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

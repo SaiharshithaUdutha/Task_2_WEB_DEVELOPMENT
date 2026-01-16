@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    min-height:100vh;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap:25px;
+    padding:30px;
+}
+
+.card{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#00e6e6;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.bt1 {
+    width: 100%;
+    padding:10px;
+
+
+}
+
+button:hover{
+    background:#00cccc;
+}
+
+#error{
+    margin-top:10px;
+    color:#8cffb2;
+}
+
+.todo{
+   
+    gap:10px;
+}
+
+.todo input{
+    flex:1;
+}
+
+#taskList{
+    margin-top:15px;
+    list-style:none;
+}
+
+#taskList li{
+    background: rgba(255,255,255,0.2);
+    padding:10px;
+    border-radius:8px;
+    margin-top:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#taskList li:hover{
+    background: rgba(255,0,0,0.4);
+    text-decoration: line-through;
+}
+.add-btn{
+    margin-top:15px;
+}
+
+#taskList li{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background: rgba(255,255,255,0.25);
+    padding:12px 15px;
+    border-radius:10px;
+    margin-top:10px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+#taskList li:hover{
+    background: rgba(255,0,0,0.45);
+    text-decoration: line-through;
+}
